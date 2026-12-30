@@ -20,7 +20,7 @@ const NO_MESSAGES = [
 
 const PROPOSAL_GIF = "https://media1.tenor.com/m/N7GiO8UsfooAAAAC/bubu-dudu-heart.gif"; // Bubu Dudu Heart Sticker
 const SUCCESS_GIF = "https://media.tenor.com/skdV4MKVLgMAAAAj/bear-hug.gif"; // Bear hug gif
-const COUPLE_IMAGE = "https://static.toiimg.com/thumb/121615492.jpg?imgsize=31114&photoid=121615492&width=600&height=335&resizemode=75"; // Virat & Anushka
+const COUPLE_IMAGE = "/sima.JPG.JPG";
 
 export default function ValentineProposal() {
   const [noClicks, setNoClicks] = useState(0);
